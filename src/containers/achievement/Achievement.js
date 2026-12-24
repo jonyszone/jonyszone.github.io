@@ -14,7 +14,7 @@ export default function Achievement() {
       <div className="main" id="achievements">
         <div className="achievement-main-div">
           <div className="achievement-header">
-            <p className="section-label">Achievements</p>
+            <p className="section-label">Certifications</p>
             <h1
               className={
                 isDark

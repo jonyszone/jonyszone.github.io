@@ -23,12 +23,12 @@ export default function Footer() {
             <a href="#greeting">Home</a>
             <a href="#skills">Skills</a>
             <a href="#experience">Experience</a>
-            <a href="#achievements">Achievements</a>
+            <a href="#achievements">Certifications</a>
             <a href="#contact">Contact</a>
           </div>
           <div className="footer-divider" />
           <p className="footer-copy">
-            © {year} Shafi UL Islam · Designed &amp; built with passion
+            © {year} Shafi Ul Islam · Designed &amp; built with passion
           </p>
         </div>
       </footer>

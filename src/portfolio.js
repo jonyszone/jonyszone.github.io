@@ -20,13 +20,11 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Shafi UL Islam",
-  title: "Senior Software Engineer",
-  subTitle: emoji(
-    "A Senior Software Engineer 🚀 with 5+ years of experience building Mobile applications with Java / Kotlin / Android / Flutter — currently at Cyberdyne Technology Ltd."
-  ),
-  resumeLink:
-    "https://drive.google.com/file/d/1LG2h1VHCMvjhe_8PHtbJMZBTarFYhXVa/view?usp=drive_link", // Set to empty to hide the button
+  username: "Shafi Ul Islam",
+  title: "Senior Mobile Engineer",
+  subTitle:
+    "I build mobile apps in Flutter and native Android, and often the backend too, these days mostly in Rust. I started out in Android with Java, moved into Flutter in 2023 and added Kotlin later. 4+ years in, I work as a Senior Software Engineer at Cyberdyne Technology Ltd.",
+  resumeLink: "", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -34,13 +32,13 @@ const greeting = {
 
 const socialMediaLinks = {
   github: "https://github.com/jonyszone",
-  linkedin: "https://bd.linkedin.com/in/jonyszone/",
+  linkedin: "https://www.linkedin.com/in/shafi-ul-islam/",
   gmail: "jonyszone@gmail.com",
- // gitlab: "https://gitlab.com/saadpasta",
+  // gitlab: "https://gitlab.com/saadpasta",
   facebook: "https://www.facebook.com/itsmeshafiul",
   twitter: "https://twitter.com/JONYSZONE",
   medium: "https://medium.com/@jonyszone",
- // stackoverflow: "",
+  // stackoverflow: "",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -50,22 +48,14 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I Build",
-  subTitle: "ANDROID DEVELOPER PASSIONATE ABOUT BUILDING GREAT MOBILE EXPERIENCES",
+  subTitle:
+    "MOBILE APPS IN FLUTTER AND NATIVE ANDROID, WITH THE BACKEND BEHIND THEM",
   skills: [
-    emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your mobile applications"
-    ),
-    emoji("⚡ Native Android Applications Development with Java, Kotlin"),
-    emoji(
-      "⚡ Integration of third party dependencies such as Firebase/ Retrofit / OKHttp etc."
-    ),
-    emoji(
-      "⚡ Develop highly interactive Cross Platform Interfaces with flutter"
-    ),
-    emoji(
-      "⚡ Super fast blazing working procedure that you'll love"
-    )
-    
+    "Cross-platform Android and iOS apps in Flutter, with GetX and Provider",
+    "Native Android apps in Java and Kotlin, with MVVM and offline storage",
+    "Backends and REST APIs, now mostly in Rust, and also in Laravel and FastAPI",
+    "AI features with the OpenAI and Gemini APIs, like voice input and chat assistants",
+    "Firebase, Retrofit, OkHttp and other third-party services"
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -91,6 +81,10 @@ https://fontawesome.com/icons?d=gallery */
     {
       skillName: "Dart",
       fontAwesomeClassname: "fas fa-bullseye"
+    },
+    {
+      skillName: "Rust",
+      fontAwesomeClassname: "fab fa-rust"
     },
     {
       skillName: "Git",
@@ -132,28 +126,16 @@ const educationInfo = {
     {
       schoolName: "Northern University Bangladesh",
       logo: require("./assets/images/northern.png"),
-      subHeader: "Bachelor of Science in Computer Science",
+      subHeader: "B.Sc. in Computer Science and Engineering",
       duration: "January 2016 - April 2021",
-      desc: "Took courses about Software Engineering, Discreate Mathematics, Operating Systems, etc.....",
-      descBullets: [
-        "Participated in cultural events at university.",
-        "Showcased creativity by decorating various university events.",
-        "Cherish fond memories of these experiences.",
-        "Appreciate the university despite not being the top choice."
-      ]
+      desc: "Studied software engineering, discrete mathematics, operating systems and more."
     },
     {
       schoolName: "Palashbari Govt. College",
       logo: require("./assets/images/palashbari.png"),
-      subHeader: "Intermediate of Science",
+      subHeader: "Higher Secondary, Science",
       duration: "September 2011 - April 2014",
-      desc: "Ranked top 10% in the program. Took courses about science subjects ...",
-      descBullets: [
-        "Activities and societies: Playing sports in an organized competitive association.",
-        "Doing sports for fun (football, cricket, long-distance running, badminton).",
-        "Participating in outdoor activities (football, cricket, badminton) and physical fitness training (swimming) Taking lessons (swimming)."
-    
-    ]
+      desc: "Ranked in the top 10% of the program."
     }
   ]
 };
@@ -161,7 +143,7 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: false, //Set it to true to show Proficiency Section
   experience: [
     {
       Stack: "Android App Development", //Insert stack or technology you have experience in
@@ -195,49 +177,52 @@ const workExperiences = {
     {
       role: "Senior Software Engineer",
       company: "Cyberdyne Technology Ltd.",
-      companylogo: require("./assets/images/cyberdyne.png"), // Cyberdyne Technology Ltd
+      companylogo: require("./assets/images/cyberdyne.png"),
       date: "September 2025 – Present",
-      desc: "Leading mobile application development as a Senior Software Engineer, architecting scalable solutions and mentoring junior developers across cross-functional teams.",
+      desc: "I build and maintain Flutter apps for enterprise clients on Android and iOS, and work on their backends.",
       descBullets: [
-        "Architecting and delivering production-grade mobile applications",
-        "Leading code reviews and enforcing engineering best practices",
-        "Collaborating with product and design teams on feature roadmaps"
+        "Work on Connect Donor with the team, on both the app and the backend",
+        "Write native Swift and Kotlin code where Flutter plugins fall short",
+        "Build APIs, now mostly in Rust and also in Laravel and FastAPI",
+        "Write unit, widget and integration tests, and review teammates' pull requests"
       ]
     },
     {
-      role: "Mobile Application Developer",
+      role: "Founder and Full Stack Developer",
+      company: "ShafixLab",
+      companylogo: require("./assets/images/shafixlab.svg"),
+      date: "January 2026 – Present",
+      desc: "I'm starting my own small studio for mobile and web apps.",
+      descBullets: ["Built its website and deployed it on Vercel"]
+    },
+    {
+      role: "Freelance Flutter Developer",
+      company: "Self-employed",
+      date: "February 2025 – August 2025",
+      desc: "I worked on a client's cash management app in Flutter, on its finance features."
+    },
+    {
+      role: "Mobile App Developer",
       company: "Krazy IT Pty Ltd.",
-      companylogo: require("./assets/images/krazyit.webp"), // Krazy IT Pty Ltd
-      date: "October 2023 – January 2025",
-      desc: "Developed and shipped cross-platform mobile applications for Australian clients, working in an agile environment with a focus on performance and clean architecture.",
+      companylogo: require("./assets/images/krazyit.webp"),
+      date: "November 2023 – January 2025",
+      desc: "I built production Flutter apps for international clients from the company's Bangladesh office, and started using Kotlin midway.",
       descBullets: [
-        "Built Flutter and native Android apps for client projects",
-        "Integrated REST APIs, Firebase, and third-party SDKs",
-        "Maintained CI/CD pipelines and app store deployments"
+        "Worked on the Geekify customer app",
+        "Built reusable UI components and GetX patterns",
+        "Integrated REST APIs and third-party services, and worked on app store optimization"
       ]
     },
     {
-      role: "Android App Developer",
+      role: "Android Developer",
       company: "SEO Expate Bangladesh Ltd.",
       companylogo: require("./assets/images/seoexpate.png"),
       date: "July 2022 – October 2023",
-      desc: "Crafted management-focused Android applications. Skilled in Java/Kotlin, UI/UX design, and collaborating with cross-functional teams to deliver efficient, user-friendly solutions.",
+      desc: "I built client Android apps in Java with MVVM, and worked on Flutter projects from mid-2023.",
       descBullets: [
-        "Built and maintained the SEO School Management Android app",
-        "Integrated Firebase, Retrofit, and third-party SDKs",
-        "Followed MVVM architecture and clean code principles"
-      ]
-    },
-    {
-      role: "Android Developer Intern",
-      company: "BITM",
-      companylogo: require("./assets/images/logo_bitm.png"),
-      date: "May 2019 – July 2019",
-      desc: "Honed Android development skills during internship at BITM. Built TourMate and a Daily Expense Tracker, gaining practical experience in mobile app development and SQLite.",
-      descBullets: [
-        "Built TourMate — a travel companion Android app",
-        "Developed Daily Expense Tracker with SQLite",
-        "Learned Android lifecycle, fragments, and RecyclerView"
+        "Integrated Firebase and REST APIs with Retrofit and OkHttp",
+        "Added offline storage with SQLite and synced it with remote backends",
+        "Fixed production bugs and shipped regular updates"
       ]
     }
   ]
@@ -247,79 +232,58 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
   title: "Projects",
-  subtitle: "APPS AND PLATFORMS I'VE BUILT ACROSS MOBILE, WEB AND BACKEND",
+  subtitle: "APPS I'VE WORKED ON, MOSTLY AS PART OF A TEAM",
   projects: [
     {
-      image: require("./assets/images/geekify.png"),
-      projectName: "Geekify — Tech Service Platform",
+      projectName: "Connect Donor",
       projectDesc:
-        "On-demand tech repair & IT service platform for Australian customers. Built native Android & iOS apps with real-time booking, technician tracking, and payment integration.",
+        "Blood donation app with donor search, emergency requests and push notifications. It's a team project at Cyberdyne Technology, and I worked on both the mobile app and the backend. Flutter, Laravel, MySQL.",
       footerLink: [
         {
-          name: "Android App",
-          url: "https://play.google.com/store/apps/details?id=com.krazyit.geekify"
+          name: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.cyberdyne.blood"
         },
         {
-          name: "iOS App",
-          url: "https://apps.apple.com/app/1665418506"
+          name: "App Store",
+          url: "https://apps.apple.com/us/app/connect-donor/id6755453711"
         }
       ]
     },
     {
-      image: require("./assets/images/cyberdyne_full.png"),
-      projectName: "Daily Ibadat — Islamic Companion App",
+      image: require("./assets/images/geekify.png"),
+      projectName: "Geekify (customer app)",
       projectDesc:
-        "Full-stack Islamic lifestyle app with prayer times, Quran, and daily worship tracking. Built Android & iOS apps, Laravel REST backend, React web frontend, and explored FastAPI for microservices.",
+        "App for booking a technician from an Australian tech support company. At Krazy IT I added a Gemini AI assistant with voice input and redesigned the home, store and cart pages. Flutter, GetX, Gemini API.",
       footerLink: [
         {
-          name: "View Project",
-          url: "#"
+          name: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.krazyit.geekify"
+        },
+        {
+          name: "App Store",
+          url: "https://apps.apple.com/au/app/geekify-technologies-by-geeks/id1665418506"
         }
       ]
     },
     {
       image: require("./assets/images/pmr.jpg"),
-      projectName: "PMR — Personal Medical Record",
+      projectName: "Personal Medical Record (PMR)",
       projectDesc:
-        "Mobile app for managing personal health records, doctor visits, prescriptions, and medical history. Built for Cyberdyne Technology Ltd.",
-      footerLink: [
-        {
-          name: "View Details",
-          url: "https://cyberdynetechnologyltd.com/service-details/5"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/connect_donor.jpg"),
-      projectName: "Connect Donor — Blood Donation App",
-      projectDesc:
-        "Android app connecting blood donors with recipients in real time. Features location-based donor search, emergency requests, and donor profile management.",
-      footerLink: [
-        {
-          name: "View Details",
-          url: "https://cyberdynetechnologyltd.com/service-details/3"
-        }
-      ]
+        "Healthcare app for patient records, lab results and PDF reports, with role-based access. Flutter, Laravel, MySQL."
     },
     {
       image: require("./assets/images/seo_school.png"),
-      projectName: "SEO School Management App",
+      projectName: "School Management System",
       projectDesc:
-        "Comprehensive Android school management system covering student records, attendance, exams, results, and HR — deployed across multiple institutions in Bangladesh.",
-      footerLink: [
-        {
-          name: "Play Store",
-          url: "https://play.google.com/store/apps/details?id=com.schoolmanagement.android"
-        }
-      ]
+        "App for students, teachers and administrators with attendance, results and announcements. Android, Java, Firebase, MVVM."
     }
   ],
   display: true
@@ -329,49 +293,22 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+  title: "Certifications",
+  subtitle: "Courses I've completed",
 
   achievementsCards: [
     {
-      title: "Certified C++ And Java Developer",
+      title: "Android Developer Fundamentals",
       subtitle:
-        "Completed a comprehensive course covering programming fundamentals with C++ and Java.",
-      image: require("./assets/images/geekify.png"),
-      imageAlt: "C++ Java Certification",
-      footerLink: [
-        {
-          name: "View Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        }
-      ]
+        "BITM. I built TourMate, a travel app, and a daily expense tracker during the course.",
+      image: require("./assets/images/logo_bitm.png"),
+      imageAlt: "BITM logo",
+      footerLink: []
     },
     {
-      title: "Certified Android App Developer",
-      subtitle:
-        "Developed TourMate and Daily Expense Tracker apps during internship at BITM.",
-      image: require("./assets/images/pmr.jpg"),
-      imageAlt: "Android Developer Certification",
-      footerLink: [
-        {
-          name: "View Certification",
-          url: "#"
-        }
-      ]
-    },
-    {
-      title: "Mobile Application Developer",
-      subtitle:
-        "Awarded certification from the App Development Team of SEO Expate Bangladesh for outstanding mobile app contributions.",
-      image: require("./assets/images/connect_donor.jpg"),
-      imageAlt: "Mobile Developer Award",
-      footerLink: [
-        {
-          name: "View on Play Store",
-          url: "https://play.google.com/store/apps/details?id=com.schoolmanagement.android"
-        }
-      ]
+      title: "C++ and Java: The Complete Guide",
+      subtitle: "LEADS. Programming fundamentals with C++ and Java.",
+      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -430,14 +367,14 @@ const podcastSection = {
   podcast: [
     //"https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+88-01773405828",
+  number: "+8801773405828",
   email_address: "jonyszone@gmail.com"
 };
 
@@ -445,10 +382,10 @@ const contactInfo = {
 
 const twitterDetails = {
   userName: "jonyszone", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,

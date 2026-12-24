@@ -1,0 +1,14 @@
+@import "./globalColor";
+
+.App {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.App-link {
+  color: $accentColor;
+}
+
+.subTitle {
+  color: $subTitle;
+}
