@@ -36,7 +36,6 @@
   align-items: flex-end;
   justify-content: center;
   position: relative;
-  overflow: hidden;
 }
 
 .experience-banner::after {
@@ -50,7 +49,6 @@
   position: absolute;
   inset: 0;
   background: $experienceCardBlurredDivLG;
-  filter: blur(4px);
   height: 10rem;
   border-radius: 0;
 }

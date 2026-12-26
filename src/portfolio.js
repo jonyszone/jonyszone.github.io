@@ -190,7 +190,7 @@ const workExperiences = {
     {
       role: "Founder and Full Stack Developer",
       company: "ShafixLab",
-      companylogo: require("./assets/images/shafixlab.svg"),
+      companylogo: require("./assets/images/shafixlab.svg").default,
       date: "January 2026 – Present",
       desc: "I'm starting my own small studio for mobile and web apps.",
       descBullets: ["Built its website and deployed it on Vercel"]
