@@ -177,7 +177,7 @@ const workExperiences = {
     {
       role: "Senior Software Engineer",
       company: "Cyberdyne Technology Ltd.",
-      companylogo: require("./assets/images/cyberdyne.png"),
+      companylogo: require("./assets/images/cyberdyne_full.png"),
       date: "September 2025 – Present",
       desc: "I build and maintain Flutter apps for enterprise clients on Android and iOS, and work on their backends.",
       descBullets: [
